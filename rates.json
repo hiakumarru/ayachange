@@ -1,118 +1,118 @@
 {
-  "updated": "2026-12-13T21:00:27.875Z",
+  "updated": "2026-12-14T09:28:04.794Z",
   "source": "https://www.charafchange.com/#cours",
   "rates": {
     "EUR": {
-      "buy": 10.77,
-      "sell": 11.09,
-      "prevBuy": 10.78,
-      "prevSell": 11.1,
+      "buy": 10.76,
+      "sell": 11.08,
+      "prevBuy": 10.77,
+      "prevSell": 11.09,
       "history": [
-        10.77,
         10.8,
         10.77,
         10.77,
         10.77,
         10.77,
-        10.77
+        10.77,
+        10.76
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "USD": {
-      "buy": 9.95,
-      "sell": 10.27,
-      "prevBuy": 9.94,
-      "prevSell": 10.26,
+      "buy": 9.99,
+      "sell": 10.31,
+      "prevBuy": 9.95,
+      "prevSell": 10.27,
       "history": [
-        9.96,
         9.94,
         9.91,
         9.91,
         9.95,
         9.95,
-        9.95
+        9.95,
+        9.99
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "GBP": {
-      "buy": 12.93,
-      "sell": 13.28,
-      "prevBuy": 12.96,
-      "prevSell": 13.31,
+      "buy": 12.92,
+      "sell": 13.27,
+      "prevBuy": 12.93,
+      "prevSell": 13.28,
       "history": [
         12.94,
-        12.94,
         12.95,
         12.95,
         12.93,
         12.93,
-        12.93
+        12.93,
+        12.92
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "SAR": {
-      "buy": 2.66,
-      "sell": 2.76,
-      "prevBuy": 2.65,
-      "prevSell": 2.75,
+      "buy": 2.67,
+      "sell": 2.77,
+      "prevBuy": 2.66,
+      "prevSell": 2.76,
       "history": [
-        2.66,
         2.65,
         2.65,
         2.65,
         2.66,
         2.66,
-        2.66
+        2.66,
+        2.67
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "AED": {
-      "buy": 2.69,
-      "sell": 2.8,
-      "prevBuy": 2.68,
-      "prevSell": 2.79,
+      "buy": 2.7,
+      "sell": 2.81,
+      "prevBuy": 2.69,
+      "prevSell": 2.8,
       "history": [
         2.69,
-        2.69,
         2.68,
         2.68,
         2.69,
         2.69,
-        2.69
+        2.69,
+        2.7
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "CHF": {
-      "buy": 11.6,
-      "sell": 11.91,
-      "prevBuy": 11.59,
-      "prevSell": 11.9,
+      "buy": 11.57,
+      "sell": 11.88,
+      "prevBuy": 11.6,
+      "prevSell": 11.91,
       "history": [
-        11.69,
         11.64,
         11.59,
         11.59,
         11.6,
         11.6,
-        11.6
+        11.6,
+        11.57
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     "CAD": {
-      "buy": 6.91,
-      "sell": 7.1,
-      "prevBuy": 6.93,
-      "prevSell": 7.12,
+      "buy": 6.92,
+      "sell": 7.11,
+      "prevBuy": 6.91,
+      "prevSell": 7.1,
       "history": [
-        6.96,
         6.95,
         6.93,
         6.93,
         6.91,
         6.91,
-        6.91
+        6.91,
+        6.92
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     }
   }
 }
